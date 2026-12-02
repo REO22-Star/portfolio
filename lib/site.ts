@@ -275,26 +275,27 @@ export const PROCESS = [
 ] as const;
 
 // -----------------------------------------------------------------------------
-// RESUME TIMELINE — placeholder, drafted from project history. Edit freely.
+// RESUME TIMELINE — must match the CV (Roland_Emmanuel_Osaro_CV.docx).
+// Change both together: recruiters compare them side by side.
 // -----------------------------------------------------------------------------
 export const RESUME = [
   {
-    period: "2024 — Present",
-    title: "CRM / AI Automation & HubSpot Developer",
-    org: "Freelance",
-    desc: "Building HubSpot CMS themes, email systems, and automation for clients across marketing, hospitality, and fintech.",
+    period: "Feb 2025 — Present",
+    title: "Automation Developer",
+    org: "Chloe Consulting · HubSpot Solutions Partner & RevOps agency · Remote",
+    desc: "Build n8n and HubSpot API automations for B2B clients: duplicate-record cleanup, a rate-limit-safe Intercom → HubSpot subscriber sync, an AI lead enrichment and scoring pipeline with Claude, and sequential quote numbering across 11 years of migrated invoices. Configure lifecycle stages, pipelines, workflows, segmentation and data migrations, and developed the agency's custom HubSpot CMS theme in HubL.",
   },
   {
     period: "2023 — 2024",
-    title: "HubSpot & Web Developer",
-    org: "Client Projects",
-    desc: "Delivered email template systems, landing pages, and Next.js applications from design through production deployment.",
+    title: "Front Desk Teller / Operations Support",
+    org: "United Bank for Africa (UBA) · Jos, Nigeria",
+    desc: "Processed customer transactions in line with banking procedures, maintained transaction and compliance documentation, and supported ATM operations, cash replenishment and balancing.",
   },
   {
     period: "2022 — 2023",
-    title: "Automation Developer",
-    org: "Independent",
-    desc: "Designed workflow automations and API integrations connecting CRMs to marketing and operations tools.",
+    title: "Class Teacher",
+    org: "Peniel Land Christian Academy International · Jos, Nigeria",
+    desc: "Delivered structured classroom instruction and communicated student progress to parents and school management.",
   },
 ] as const;
 
